@@ -1,0 +1,6 @@
+cd E:\grovdom-telegram
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/2507779/grovdom-telegram.git
+git push -u origin main
